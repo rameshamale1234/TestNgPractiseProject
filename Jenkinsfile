@@ -4,6 +4,10 @@ pipeline {
     tools {
         maven 'Maven-3'
     }
+    
+    triggers {
+        githubPush()
+    }
 
     stages {
         stage('Checkout') {
