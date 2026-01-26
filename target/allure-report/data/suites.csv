@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2956","loginWithValid","Surefire suite","2026-01-26","passed","2026-01-26","tests.LoginTest","Surefire test","tests.LoginTest","loginWithValid"
+"","526","loginWithInValidEmail","Surefire suite","2026-01-26","passed","2026-01-26","tests.LoginTest","Surefire test","tests.LoginTest","loginWithInValidEmail"
+"","256","loginWithInValidPassword","Surefire suite","2026-01-26","passed","2026-01-26","tests.LoginTest","Surefire test","tests.LoginTest","loginWithInValidPassword"
+"","235","loginWithInValidPasswordEmail","Surefire suite","2026-01-26","passed","2026-01-26","tests.LoginTest","Surefire test","tests.LoginTest","loginWithInValidPasswordEmail"

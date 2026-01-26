@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-26T11:41:11 IST" name="Surefire suite" finished-at="2026-01-26T11:41:32 IST" duration-ms="20393">
+    <groups>
+      <group name="Regression">
+        <method signature="LoginTest.loginWithInValidPassword()[pri:0, instance:tests.LoginTest@52b1beb6]" name="loginWithInValidPassword" class="tests.LoginTest"/>
+        <method signature="LoginTest.loginWithInValidPasswordEmail()[pri:0, instance:tests.LoginTest@52b1beb6]" name="loginWithInValidPasswordEmail" class="tests.LoginTest"/>
+      </group> <!-- Regression -->
+      <group name="LoginSanity">
+        <method signature="LoginTest.loginWithInValidEmail()[pri:0, instance:tests.LoginTest@52b1beb6]" name="loginWithInValidEmail" class="tests.LoginTest"/>
+        <method signature="LoginTest.loginWithInValidPassword()[pri:0, instance:tests.LoginTest@52b1beb6]" name="loginWithInValidPassword" class="tests.LoginTest"/>
+        <method signature="LoginTest.loginWithInValidPasswordEmail()[pri:0, instance:tests.LoginTest@52b1beb6]" name="loginWithInValidPasswordEmail" class="tests.LoginTest"/>
+      </group> <!-- LoginSanity -->
+    </groups>
+    <test started-at="2026-01-26T11:41:11 IST" name="Surefire test" finished-at="2026-01-26T11:41:32 IST" duration-ms="20393">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:11 IST" name="launchApplication" finished-at="2026-01-26T11:41:16 IST" duration-ms="4351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginWithInValidEmail()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:16 IST" name="loginWithInValidEmail" finished-at="2026-01-26T11:41:16 IST" duration-ms="585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInValidEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:16 IST" name="tearDown" finished-at="2026-01-26T11:41:17 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:17 IST" name="launchApplication" finished-at="2026-01-26T11:41:20 IST" duration-ms="3381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginWithInValidPassword()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:20 IST" name="loginWithInValidPassword" finished-at="2026-01-26T11:41:20 IST" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInValidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:20 IST" name="tearDown" finished-at="2026-01-26T11:41:21 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:21 IST" name="launchApplication" finished-at="2026-01-26T11:41:24 IST" duration-ms="3310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginWithInValidPasswordEmail()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:24 IST" name="loginWithInValidPasswordEmail" finished-at="2026-01-26T11:41:24 IST" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInValidPasswordEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:24 IST" name="tearDown" finished-at="2026-01-26T11:41:24 IST" duration-ms="192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:24 IST" name="launchApplication" finished-at="2026-01-26T11:41:29 IST" duration-ms="4333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginWithValid()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:29 IST" name="loginWithValid" finished-at="2026-01-26T11:41:32 IST" duration-ms="2957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValid -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52b1beb6]" started-at="2026-01-26T11:41:32 IST" name="tearDown" finished-at="2026-01-26T11:41:32 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="base.BaseTest">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:base.BaseTest@4b8ee4de]" started-at="2026-01-26T11:41:11 IST" name="setupSuite" finished-at="2026-01-26T11:41:11 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="closeDatabaseConnection()[pri:0, instance:base.BaseTest@4b8ee4de]" started-at="2026-01-26T11:41:32 IST" name="closeDatabaseConnection" finished-at="2026-01-26T11:41:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDatabaseConnection -->
+      </class> <!-- base.BaseTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
