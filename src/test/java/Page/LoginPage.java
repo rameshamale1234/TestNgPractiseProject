@@ -19,6 +19,7 @@ public class LoginPage{
     By EmailIDField = By.xpath("//input[@data-qa='login-email']");
     By passwordInput = By.xpath("//input[@data-qa='login-password']");
     By loginButton = By.xpath("//button[@data-qa='login-button']");
+    By producPageLink = By.xpath("//a[@href='/products']");
 
 
     public void enterEmail(String email) {
@@ -34,5 +35,9 @@ public class LoginPage{
     public void clickLoginButton() {
         driver.findElement(loginButton).click();
     }
+    
+    public void clickProductPageLink() {
+		driver.findElement(producPageLink).click();
+	}
     
 }
